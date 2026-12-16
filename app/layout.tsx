@@ -7,6 +7,7 @@ import { business } from "@/lib/content";
 import { SiteLink } from "@/components/SiteLink";
 import "./globals.css";
 import "./hero-refresh.css";
+import "./vimeo.css";
 
 const serif = Cormorant_Garamond({ subsets: ["latin"], variable: "--font-serif", display: "swap" });
 const sans = Manrope({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
