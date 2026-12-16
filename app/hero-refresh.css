@@ -26,6 +26,12 @@
   object-position: 49% center;
 }
 
+.hero-images-pair figure img.hero-offer-image {
+  object-fit: contain;
+  object-position: center;
+  background: #160d08;
+}
+
 .hero-images-pair figure::after {
   content: "";
   position: absolute;

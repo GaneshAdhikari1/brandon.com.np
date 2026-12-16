@@ -16,7 +16,7 @@ export default function Home() {
   return <>
     <section className="home-hero">
       <div className="hero-copy"><span className="eyebrow">Ladies & gents tailoring · Bagbazar</span><h1>Tailored for Your <em>Finest Moments.</em></h1><p>Custom tailoring for ladies and gents in Bagbazar, Kathmandu—from wedding suits and tuxedos to traditional Nepali dress, office wear, and party wear.</p><div className="button-row"><SiteLink className="button button-light" href="/book">Book a Free Consultation</SiteLink><SiteLink className="button button-outline-light" href="/collections">Explore Collections</SiteLink></div></div>
-      <div className="hero-images hero-images-pair"><figure><img src="/images/home-tailoring-pair.webp" alt="Gents ceremonial tailoring and ladies professional tailoring together in the Brandon fabric showroom" /><figcaption>Ladies &amp; gents · Tailored with distinction</figcaption></figure></div>
+      <div className="hero-images hero-images-pair"><figure><img className="hero-offer-image" src="/images/hero-offer-christmas-20-off.png" alt="Brandon tailoring Christmas and New Year offer: 20% off all services" /><figcaption>20% off all services · Book your appointment</figcaption></figure></div>
       <div className="hero-line">Wedding · Traditional · Office · Party</div>
     </section>
     <section className="section container"><SectionHeading eyebrow="Five collections" title="Dress for the moment—and for yourself." copy="Explore traditional and modern tailoring directions. Exact garment options are confirmed with the business before an order begins." /><CollectionCards limit={5} /></section>
